@@ -1,0 +1,126 @@
+﻿Legajo;Apellido y nombre;CUIL;Área;Puesto;Fecha de nacimiento;Fecha de ingreso;Fecha de baja;Estado;Sueldo bruto
+1094;Fernández, Julia;20-99705830-6;Administracion;Analista;24/01/1989;28/05/2026;;Activo;2136000
+1001;Molina, Carla;27-99869893-1;VENTAS;Asistente;16/03/1998;15/05/2022;;Activo;1144000
+1002;Ríos, Diego;20-99071993-5;ventas;Asistente;25/03/1990;20/12/2018;15/02/2026;Baja;1585000
+1052;Castro, Andrés;20-99048709-0;Operaciones;Asistente;26/11/1968;10/07/2023;;Activo;1306000
+1005;Medina, Sofía;20-99874448-3;Ventas ;Coordinador;01/06/1986;04/07/2023;;Baja;2698000
+1026;Benítez, Paula;27-99327220-0;;Coordinador;08/04/1998;12/09/2026;;Activo;3044000
+1080;Ríos, Paula;20-99290212-5;ADMINISTRACIÓN;Asistente;18/04/1992;24/06/2025;;Activo;1292000
+1063;Castro, Micaela;20-99553255-8;Operaciones;Asistente;21/10/1977;2017-02-03;;Activo;1171000
+1019;Núñez, Paula;20-99063880-3;Vetnas;Asistente;01/03/1993;15/08/2018;05/10/2025;Activo;1503000
+1066;Castro, Paula;20-99638830-2;Operaciones;Analista;25/01/1994;30/05/2017;08/10/2025;Baja;2212000
+1039;Núñez, Sofía;20-99494552-2;Operaciones;Coordinador;14/04/1980;22/09/2022;;Activo;2644000
+1064;Suárez, Valeria;20-99382416-0;Operaciones;Analista;03/07/1981;21/09/2018;;Activo;2139000
+1006;Suárez, Tomás;27-99353265-2;Ventas;Analista;04/09/1991;2021-02-16;;Activo;2061000
+1022;Suárez, Micaela;20-99061559-5;Ventas;Analista;22/07/2000;24/05/2017;;Baja;1853000
+1011;Suárez, Sofía;27-99364038-2;Ventas;Analista;13/01/1968;23/02/2025;20/03/2026;Baja;1935000
+1044;Suárez, Laura;20-99995858-4;Operaciones;Analista;30/11/1992;30/11/2025;;Activo;1622000
+1046;Núñez, Micaela;20-99365285-8;Operaciones;Coordinador;25/05/2000;31/02/2023;;Activo;3544000
+1082;Rossi, Andrés;27-99496312-6;Adm.;Coordinador;24/11/1973;03/01/2026;;Activo;3167000
+1034;Gómez, Lucía;20-99769824-0;Ventas;Analista;07/02/1997;04/25/2024;;Activo;1702000
+1016;Cabrera, Lucía;20-99311900-9;Ventas;Asistente;18/11/1990;23/06/2019;02/01/2016;Baja;1163000
+1051;Silva, Sofía;27-99917239-9;Operaciones;Coordinador;13/03/1992;17/08/2018;08/06/2026;Baja;2893000
+1112;Acosta, Gonzalo;20-99730107-3;RRHH;Coordinador;11/04/1997;20/11/2021;;Activo;2712000
+1119;Suárez, Gonzalo;27-99242227-6;RRHH;Coordinador;06/12/1992;15 de marzo de 2022;;Activo;2968000
+1084;Silva, Diego;20-99498236-3;Administracion;Analista;02/02/1995;20/03/2026;;Activo;2054000
+1010;Silva, Valeria;27-99058856-8;Ventas;Coordinador;23/11/1996;05/04/2021;10/02/2024;Baja;3262000
+1018;Fernández, Tomás;27-99585565-3;Ventas;Analista;11/09/1969;;;Activo;2296000
+1014;Cabrera, Pablo;27-99180370-5;Ventas;Asistente;11/02/1976;17/05/2020;;Activo;1282000
+1102;Pereyra, Federico;27-99511060-7;Sistemas;Analista;19/04/1970;26/03/2019;31/07/2026;Baja;1981000
+1089;Molina, Diego;20-99467360-3; Administración;Coordinador;12/11/1991;10/03/2062;;Activo;3616000
+1093;Suárez, Paula;20-99397196-1;Administración;Analista;18/01/1979;30/09/2025;;Activo;2284000
+1121;Rossi, Micaela;27-99489148-6;Administración;Coordinador;30/04/1994;05/03/2024;;Activo;2638000
+1030;Molina, Julia;20-99270094-8;Ventas;Coordinador;14/08/2016;01/05/2018;;Activo;2661000
+1003;Núñez, Andrés;20-99892318-3;Ventas;Coordinador;10/04/1970;15/09/2017;;Activo;3396000
+1120;Silva, Laura;27-99230728-0;RRHH;Analista;25/12/1996;28/08/2023;;Activo;23560000
+1032;Molina, Andrés;27-99650141-3;Ventas;Analista;31/08/1968;10/12/2017;;Activo;1761000
+1020;Molina, Laura;20-99220252-2;Ventas;Asistente;15/04/1973;18/01/2021;;Activo;0
+1071;Cabrera, Julia;20-99509440-2;Operaciones;Coordinador;01/03/1988;26/08/2020;;Activo;2627000
+1113;Fernández, Martín;20-99329616-4;Recursos Humanos;Coordinador;03/01/1968;24/01/2018;;Activo;$ 2.659.000
+1081;Gómez, Federico;27-99702156-3;Administración;Coordinador;24/07/1995;23/09/2024;;Activo;3281000
+1047;Acosta, Sofía;27-99605626-6;Operaciones;Coordinador;18/11/1996;15/03/2020;;Activo;a confirmar
+1072;Núñez, Laura;27-99914600-2;Operaciones;Asistente;14/11/1983;17/07/2025;;Activo;1299000
+1105;Cabrera, Laura;20-99685517-2;Sistemas;Coordinador;11/05/1969;10/01/2023;29/01/2026;Baja;3097000
+1070;Ortiz, Micaela;20-99591624-3;Operaciones;Asistente;28/03/1976;09/12/2020;;Activo;1400000
+1033;Silva, Paula;20-99217912-1;Ventas;Asistente;10/02/1990;25/02/2024;;Activo;1464000
+1106;Molina, Valeria;20-9912345-1;Sistemas;Asistente;21/04/1985;13/08/2024;;Activo;1321000
+1061;Pereyra, Julia;27-99936411-5;Operaciones;Asistente;14/02/1980;03/05/2020;;Activo;1429000
+1015;Gómez, Sofía;20-99185624-3;Ventas;Asistente;03/11/1987;13/07/2023;04/05/2026;Baja;1439000
+1067;Medina, Julia;20-99151205-6;Operaciones;Coordinador;24/11/1992;11/11/2021;19/11/2025;Baja;3022000
+1090;Pereyra,  Micaela;20-99956158-7;Administración;Asistente;20/04/1975;16/12/2023;;Activo;1238000
+1055;Gómez, Valeria;27-99731783-7;Operaciones;Analista;23/04/1981;15/07/2024;;Activo;1670000
+1006;Suárez, Tomás;27-99353265-2;Ventas;Analista;04/09/1991;2021-02-16;;Activo;2061000
+1112;Acosta, Gonzalo;20-99730107-3;RRHH;Coordinador;11/04/1997;20/11/2021;;Activo;2712000
+1109;Molina, Tomás;20-99670623-1;Sistemas;Analista;16/05/1983;10/07/2023;;Activo;2102000
+1109;Benítez, Carla;20-99682534-6;Sistemas;Asistente;12/10/1994;11/01/2025;;Activo;1347000
+;Ríos, Pablo;27-99096498-5;Recursos Humanos;Analista;02/05/1994;10/06/2022;;Activo;2225000
+1086;Ortiz, Pablo;27-99186778-9;Administración;Asistente;19/08/1991;23/02/2023;;Activo;1411000
+1077;Rossi, Micaela;27-99489148-6;Administración;Coordinador;30/04/1994;05/03/2024;;Activo;2638000
+1004;Rossi, Laura;27-99835851-0;Ventas;Asistente;02/07/1992;25/01/2024;;Activo;1124000
+1118;Fernández, Nicolás;27-99215714-9;Recursos Humanos;Coordinador;20/07/1983;04/06/2017;;Activo;2970000
+1065;Suárez, Diego;20-99545496-4;Operaciones;Asistente;15/05/1981;19/02/2024;;Activo;1546000
+1098;Cabrera, Micaela;27-99104378-6;Sistemas;Asistente;01/06/1982;14/04/2023;;Activo;1153000
+1099;Benítez, Gonzalo;20-99523872-2;Sistemas;Asistente;20/01/1979;11/12/2023;;Activo;1514000
+1043;Castro, Tomás;20-99032428-0;Operaciones;Analista;11/09/1986;10/05/2018;09/10/2025;Baja;1699000
+1068;Benítez, Diego;20-99206630-0;Operaciones;Asistente;09/09/1983;30/07/2017;;Activo;1306000
+1075;Medina, Gonzalo;20-99186121-2;Operaciones;Analista;16/04/1994;20/03/2023;25/06/2026;Baja;1844000
+1012;Fernández, Gonzalo;27-99721091-9;Ventas;Coordinador;26/02/2000;16/10/2019;;Activo;2763000
+1107;Cabrera, Martín;27-99295603-3;Sistemas;Coordinador;25/12/1969;29/06/2019;22/04/2026;Baja;2698000
+1038;Rossi, Gonzalo;20-99042172-3;Operaciones;Analista;14/11/1979;16/02/2022;;Activo;2138000
+1029;Gómez, Nicolás;27-99925406-9;Ventas;Coordinador;19/12/1979;20/02/2019;;Activo;3417000
+1050;Benítez, Nicolás;20-99395552-4;Operaciones;Asistente;02/05/1968;08/09/2023;;Activo;1255000
+1101;Ríos, Carla;20-99034757-4;Sistemas;Coordinador;01/10/1981;10/09/2026;22/11/2026;Baja;3605000
+1110;Fernández, Diego;20-99799308-0;Sistemas;Coordinador;12/05/1978;10/03/2022;;Activo;2523000
+1010;Silva, Valeria;27-99058856-8;Ventas;Coordinador;23/11/1996;03/06/2024;03/01/2026;Baja;3262000
+1103;Benítez, Julia;27-99946069-6;Sistemas;Analista;23/12/1970;31/05/2018;;Activo;1878000
+1097;Ríos, Tomás;20-99472690-1;Sistemas;Asistente;23/05/1991;30/06/2018;;Activo;1547000
+1045;Suárez, Federico;27-99480438-9;Operaciones;Analista;09/01/1993;26/11/2018;;Activo;2077000
+1041;Rossi, Pablo;20-99169073-6;Operaciones;Coordinador;20/07/1999;10/01/2020;30/09/2025;Baja;3228000
+1115;Acosta, Andrés;20-99418368-1;Recursos Humanos;Analista;21/04/1991;13/07/2022;;Activo;1936000
+1057;Ortiz, Tomás;20-99483882-3;Operaciones;Coordinador;01/06/1986;24/08/2023;;Activo;2872000
+1023;Rossi, Diego;27-99709991-0;Ventas;Coordinador;13/09/1987;27/03/2020;;Activo;2648000
+1008;Fernández, Paula;27-99617568-0;Ventas;Analista;05/10/1998;21/01/2019;;Activo;1804000
+1062;Suárez, Andrés;27-99806969-1;Operaciones;Analista;21/06/1976;17/07/2023;;Activo;1905000
+1017;Núñez, Nicolás;27-99931950-0;Ventas;Coordinador;31/10/1982;09/10/2019;;Activo;3605000
+1085;Acosta, Nicolás;20-99957677-0;Administración;Asistente;26/06/1987;26/08/2024;11/11/2026;Baja;1469000
+1049;Molina, Micaela;27-99410165-5;Operaciones;Analista;09/01/1968;18/09/2024;;Activo;1803000
+1053;Pereyra, Gonzalo;20-99661348-9;Operaciones;Asistente;08/04/1974;19/11/2019;;Activo;1273000
+1076;Ortiz, Martín;20-99306246-5;Operaciones;Analista;12/01/1971;09/05/2020;;Activo;1689000
+1074;Ríos, Sofía;27-99736710-9;Operaciones;Asistente;25/01/1975;01/01/2025;;Activo;1303000
+1037;Fernández, Carla;27-99148293-3;Operaciones;Asistente;23/11/1989;16/10/2026;;Activo;1246000
+1013;Pereyra, Pablo;27-99778757-4;Ventas;Asistente;18/08/1984;04/12/2020;;Activo;1581000
+;;;;;;;;;
+1088;Ríos, Lucía;20-99511444-6;Administración;Coordinador;19/06/1979;08/03/2025;;Activo;3335000
+1079;Silva, Lucía;27-99535649-5;Administración;Analista;01/10/1974;20/03/2023;;Activo;1776000
+1092;Suárez, Carla;27-99032548-6;Administración;Asistente;08/02/1984;30/11/2019;;Activo;1509000
+1087;Ortiz, Valeria;27-99387888-5;Administración;Analista;20/01/1972;10/07/2019;;Activo;2215000
+1095;Fernández, Sofía;20-99011482-0;Sistemas;Coordinador;10/02/1970;11/08/2018;;Activo;2641000
+1114;Silva, Andrés;27-99502869-2;Recursos Humanos;Analista;08/02/1984;11/09/2019;;Activo;1936000
+1040;Castro, Carla;27-99846176-1;Operaciones;Analista;22/11/1996;23/06/2018;;Activo;2332000
+1108;Acosta, Valeria;20-99009851-5;Sistemas;Asistente;24/08/1993;30/05/2019;;Activo;1269000
+1027;Cabrera, Gonzalo;20-99704631-6;Ventas;Asistente;27/09/1970;12/03/2026;;Activo;1419000
+1025;Pereyra, Carla;27-99130919-0;Ventas;Coordinador;04/04/1989;18/04/2023;;Activo;3060000
+1031;Acosta, Carla;27-99908473-2;Ventas;Asistente;01/10/1998;06/04/2022;;Activo;1590000
+1054;Cabrera, Andrés;20-99289316-9;Operaciones;Coordinador;31/07/1979;05/07/2022;;Activo;3618000
+1096;Cabrera, Diego;20-99128435-5;Sistemas;Analista;29/07/1975;10/07/2025;;Activo;2171000
+1058;Gómez, Andrés;20-99326063-1;Operaciones;Analista;02/08/1973;07/01/2021;;Activo;1870000
+1104;Gómez, Pablo;20-99409327-5;Sistemas;Coordinador;29/05/2000;06/06/2026;;Activo;3551000
+1009;Benítez, Valeria;27-99000361-6;Ventas;Asistente;05/05/1977;29/03/2023;18/11/2025;Baja;1509000
+1028;Gómez, Gonzalo;20-99438317-6;Ventas;Asistente;20/06/1971;16/03/2017;;Activo;1374000
+1069;Castro, Nicolás;20-99545233-3;Operaciones;Analista;24/03/1985;20/01/2021;19/03/2026;Baja;1921000
+1091;Rossi, Carla;20-99961650-0;Administración;Coordinador;23/11/1982;08/06/2021;;Activo;2919000
+1021;Castro, Martín;20-99258415-8;Ventas;Analista;17/12/1970;29/05/2025;;Activo;2140000
+1078;Gómez, Laura;27-99204964-8;Administración;Analista;06/05/1976;25/03/2020;;Activo;1876000
+1059;Medina, Andrés;20-99935491-3;Operaciones;Coordinador;07/10/1971;20/08/2025;;Activo;2652000
+1073;Gómez, Martín;27-99924573-6;Operaciones;Asistente;13/05/1998;23/04/2021;;Activo;1415000
+1048;Benítez, Sofía;20-99281361-0;Operaciones;Coordinador;27/12/1992;25/11/2025;;Activo;3512000
+1007;Medina, Tomás;27-99454704-1;Ventas;Analista;25/09/1977;26/05/2019;;Activo;1958000
+1024;Acosta, Paula;27-99059355-3;Ventas;Coordinador;24/09/1971;26/05/2024;23/07/2026;Baja;2835000
+1035;Pereyra, Martín;27-99247387-3;Operaciones;Analista;29/06/1990;05/09/2023;;Activo;2364000
+1083;Benítez, Andrés;20-99001337-4;Administración;Coordinador;21/08/1993;28/11/2019;;Activo;3274000
+1116;Núñez, Carla;27-99758820-2;Recursos Humanos;Asistente;20/03/1993;26/10/2020;;Activo;1197000
+1056;Castro, Pablo;20-99162899-2;Operaciones;Coordinador;13/04/1975;23/04/2018;21/12/2025;Baja;2545000
+1036;Ríos, Micaela;27-99547301-7;Operaciones;Coordinador;03/03/1994;06/10/2023;;Activo;3060000
+1042;Ortiz, Laura;27-99065173-1;Operaciones;Coordinador;03/01/1988;09/12/2022;20/10/2025;Baja;3459000
+1060;Silva, Julia;20-99776695-5;Operaciones;Analista;12/03/1988;11/10/2023;28/06/2026;Baja;2231000
+1111;Ortiz, Julia;27-99309712-3;Recursos Humanos;Coordinador;01/12/1981;31/01/2024;;Activo;2861000

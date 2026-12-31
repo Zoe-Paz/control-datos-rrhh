@@ -1,0 +1,8 @@
+{
+  "name": "control-datos-rrhh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Revisa y limpia planillas de personal en el navegador, sin subir el archivo a ningún lado",
+  "license": "MIT",
+  "scripts": { "test": "node --test tests/*.test.js" }
+}
