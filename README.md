@@ -2,11 +2,11 @@
 
 Subís la planilla de personal (Excel o CSV) y en un rato tenés:
 
-1. **Qué está mal**, fila por fila y explicado en criollo.
+1. **Qué está mal**, fila por fila y explicado.
 2. **El archivo limpio**, con todo lo que se corrigió anotado.
 3. **La dotación y la rotación** de los últimos 12 meses, en total y por área.
 
-Es una página web: no se instala nada y no hace falta saber programar.
+Es una página weben donde no se instala nada y no hace falta saber programar.
 El archivo **no sale de tu computadora** (abajo está cómo comprobarlo).
 
 ![Reporte de dotación y rotación con datos ficticios](docs/reporte.png)
